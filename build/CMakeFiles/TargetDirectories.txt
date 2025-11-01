@@ -1,0 +1,3 @@
+/home/alehu/EXAMEN FINAL CORTE 2/gestion_Student/build/CMakeFiles/gestion_Student.dir
+/home/alehu/EXAMEN FINAL CORTE 2/gestion_Student/build/CMakeFiles/edit_cache.dir
+/home/alehu/EXAMEN FINAL CORTE 2/gestion_Student/build/CMakeFiles/rebuild_cache.dir
